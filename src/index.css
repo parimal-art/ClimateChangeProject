@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@theme {
+  --color-navy-900: #0a192f;
+  --color-navy-800: #112240;
+  --color-accent: #f97316;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+.chart-container {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6;
+}
+
+.card {
+  @apply bg-white rounded-lg border border-slate-200 p-5 transition-all hover:shadow-md;
+}
+
+.btn-primary {
+  @apply bg-navy-900 text-white px-6 py-2.5 rounded-lg font-semibold transition-all hover:bg-navy-800 active:scale-95;
+}
+
+.section-title {
+  @apply text-3xl font-bold tracking-tight text-navy-900 mb-8;
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full hover:bg-slate-400;
+}
